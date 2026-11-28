@@ -1,0 +1,5 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,cv_f1_macro_mean,cv_f1_macro_std,train_seconds,inference_comments_per_sec
+logistic_regression,0.7349,0.7163,0.7212,0.7177,0.7377,0.7211,0.0076,7.742,20898.4099
+linear_svm,0.74,0.7196,0.7183,0.7189,0.7396,0.719,0.0065,1.0048,22786.6419
+complement_nb,0.7019,0.6802,0.688,0.6803,0.6993,0.6843,0.0044,0.7327,30149.2221
+multinomial_nb,0.7002,0.6838,0.6653,0.6702,0.6948,0.6747,0.0087,0.9411,25728.1591

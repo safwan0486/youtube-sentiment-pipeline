@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==17.0.0
+scikit-learn==1.5.2
+joblib==1.4.2
+emoji==2.14.0
+elasticsearch==8.13.2
+matplotlib==3.9.2

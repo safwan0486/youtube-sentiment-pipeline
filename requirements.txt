@@ -1,0 +1,16 @@
+# Local (host) tooling: data collection, weak labelling, tests.
+# Training runs in Docker (`docker compose run --rm trainer`) so the pickled
+# model matches the Spark image; install torch from https://pytorch.org for GPU.
+yt-dlp>=2025.1.1
+youtube-comment-downloader>=0.1.76
+langdetect==1.0.9
+emoji>=2.14
+pandas>=2.2
+scikit-learn>=1.5
+joblib>=1.4
+matplotlib>=3.9
+transformers>=4.44
+torch>=2.5
+kafka-python>=2.0.3
+elasticsearch>=8.13,<9
+pytest>=8

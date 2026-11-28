@@ -1,0 +1,66 @@
+{
+  "best_model": "logistic_regression",
+  "n_train": 11872,
+  "n_test": 2969,
+  "label_distribution": {
+    "negative": 0.2311,
+    "neutral": 0.3469,
+    "positive": 0.422
+  },
+  "test_prediction_distribution": {
+    "negative": 0.2597,
+    "neutral": 0.3432,
+    "positive": 0.3971
+  },
+  "results": [
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.7349,
+      "precision_macro": 0.7163,
+      "recall_macro": 0.7212,
+      "f1_macro": 0.7177,
+      "f1_weighted": 0.7377,
+      "cv_f1_macro_mean": 0.7211,
+      "cv_f1_macro_std": 0.0076,
+      "train_seconds": 7.742,
+      "inference_comments_per_sec": 20898.4099
+    },
+    {
+      "model": "linear_svm",
+      "accuracy": 0.74,
+      "precision_macro": 0.7196,
+      "recall_macro": 0.7183,
+      "f1_macro": 0.7189,
+      "f1_weighted": 0.7396,
+      "cv_f1_macro_mean": 0.719,
+      "cv_f1_macro_std": 0.0065,
+      "train_seconds": 1.0048,
+      "inference_comments_per_sec": 22786.6419
+    },
+    {
+      "model": "complement_nb",
+      "accuracy": 0.7019,
+      "precision_macro": 0.6802,
+      "recall_macro": 0.688,
+      "f1_macro": 0.6803,
+      "f1_weighted": 0.6993,
+      "cv_f1_macro_mean": 0.6843,
+      "cv_f1_macro_std": 0.0044,
+      "train_seconds": 0.7327,
+      "inference_comments_per_sec": 30149.2221
+    },
+    {
+      "model": "multinomial_nb",
+      "accuracy": 0.7002,
+      "precision_macro": 0.6838,
+      "recall_macro": 0.6653,
+      "f1_macro": 0.6702,
+      "f1_weighted": 0.6948,
+      "cv_f1_macro_mean": 0.6747,
+      "cv_f1_macro_std": 0.0087,
+      "train_seconds": 0.9411,
+      "inference_comments_per_sec": 25728.1591
+    }
+  ],
+  "trained_at": "2026-11-28T05:10:47"
+}

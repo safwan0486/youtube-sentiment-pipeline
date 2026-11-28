@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# collected YouTube data stays local (it contains user names)
+data/*
+!data/.gitkeep
+# trained model is rebuilt with `docker compose run --rm trainer`
+models/*.joblib

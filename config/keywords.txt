@@ -1,0 +1,21 @@
+# Search terms used to build the batch training corpus (one per line).
+malaysia history
+malaysia politics
+malaysia economy
+malaysia vs singapore
+malaysia travel vlog
+kuala lumpur
+malaysian food
+malaysia merdeka
+anwar ibrahim
+malaysia election
+malaysia culture
+malaysia documentary
+moving to malaysia
+malaysia news
+penang
+sabah sarawak
+malaysia football
+malaysia cost of living
+malaysia education
+malaysia tourism

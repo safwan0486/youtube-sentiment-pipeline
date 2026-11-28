@@ -1,0 +1,9 @@
+# Weak-labelling with the cardiffnlp RoBERTa teacher (CPU torch).
+FROM python:3.11-slim
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu \
+    "torch>=2.5" "transformers>=4.44,<5" "pandas>=2.2" emoji
+WORKDIR /app
+COPY ytsent /app/ytsent
+COPY scripts/label_comments.py /app/scripts/label_comments.py
+ENV PYTHONUNBUFFERED=1 HF_HOME=/hf
+ENTRYPOINT ["python", "/app/scripts/label_comments.py", "--inp", "/data/comments_raw.csv", "--out", "/data/comments_labeled.csv"]
